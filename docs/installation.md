@@ -10,11 +10,13 @@ An internet connection is required during installation to download the matching 
 
 ## Install TreeK Free
 
-1. Download the latest [TreeK Free package](https://treek.support/updates/pkg_treek_free.zip) from treek.support.
+1. Open [Get TreeK Free](https://treek.support/get-treek-free) and download the ZIP.
 2. In Joomla Administrator, open **System -> Install -> Extensions**.
 3. Upload and install the TreeK package ZIP.
 4. In **Extensions: Manage**, enable the **Treek - Add-on for Kunena Forum** plugin.
 5. Open **Kunena -> Templates** and activate the TreeK template.
+
+If your TreeK Free update site still points to GitHub, install the ZIP once over your existing installation, even if you already have 4.1.1. Joomla will then use the update feed on treek.support.
 
 ## Access Level
 
