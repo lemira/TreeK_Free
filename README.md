@@ -78,8 +78,7 @@ screenshots/slides, forum examples, and a feedback forum.
 
 ## Repository Scope
 
-This repository is the public information and release home for TreeK Free. The
-[`src/`](src/) directory contains the Free-edition source from the 4.1.1 release build.
+This repository is the public information and release home for TreeK Free.
 
 Install TreeK Free using the package attached to the latest release.
 
