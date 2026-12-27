@@ -10,7 +10,7 @@
     <downloads>
       <downloadurl type="full" format="zip">https://github.com/lemira/TreeK_Free/releases/download/v4.1.1/pkg_treek_free.zip</downloadurl>
     </downloads>
-    <sha256>03c9f1da405f6734b06c3131490f8e1e17680749908445e9d7f6d9e8b230b3fa</sha256>
+    <sha256>1b99c2bca95750a526d2143571b6b1f78e082b3cd97ff348e3aefa9460cc0403</sha256>
     <changelogurl>https://raw.githubusercontent.com/lemira/TreeK_Free/main/updates/changelog.xml</changelogurl>
     <tags>
       <tag>stable</tag>
