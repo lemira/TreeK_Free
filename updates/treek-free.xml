@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>TreeK Free</name>
+    <description>TreeK Free package for Kunena Forum.</description>
+    <element>pkg_treek</element>
+    <type>package</type>
+    <version>4.1.1</version>
+    <infourl title="TreeK Project">https://treek.support</infourl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/lemira/TreeK_Free/releases/download/v4.1.1/pkg_treek_free.zip</downloadurl>
+    </downloads>
+    <sha256>03c9f1da405f6734b06c3131490f8e1e17680749908445e9d7f6d9e8b230b3fa</sha256>
+    <changelogurl>https://raw.githubusercontent.com/lemira/TreeK_Free/main/updates/changelog.xml</changelogurl>
+    <tags>
+      <tag>stable</tag>
+    </tags>
+    <maintainer>Leonid Ratner</maintainer>
+    <maintainerurl>https://treek.support</maintainerurl>
+    <targetplatform name="joomla" version="5\.4|6\..*" />
+    <client>site</client>
+  </update>
+</updates>
