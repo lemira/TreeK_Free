@@ -1,4 +1,4 @@
-# TreeK
+# TreeK Free 4
 
 TreeK adds a post tree to Kunena topics. This helps users see the structure of
 responses, switch between related posts, and navigate long discussions without
