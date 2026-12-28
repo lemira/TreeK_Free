@@ -63,6 +63,7 @@ Orders and downloads are handled through [Get Skin on treek.support](https://tre
 
 ## Documentation
 
+- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html) — see how to read the tree and switch to the timeline. Some features require Pro.
 - [Installation](docs/installation.md)
 - [Free vs Pro](docs/free-vs-pro.md)
 - [Changelog](docs/changelog.md)
@@ -73,8 +74,7 @@ The public demo and support site is:
 
 https://treek.support
 
-It contains feature descriptions for full (Pro) TreeK Edition,
-screenshots/slides, forum examples, and a feedback forum.
+Explore the [interactive discussion](https://treek.support/treek-guide-411.html#discussion) or visit the [support forum](https://treek.support/forum).
 
 ## Repository Scope
 
