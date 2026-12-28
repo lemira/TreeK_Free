@@ -63,7 +63,7 @@ Orders and downloads are handled through [Get Skin on treek.support](https://tre
 
 ## Documentation
 
-- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html) — see how to read the tree and switch to the timeline. Some features require Pro.
+- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html) — see how to follow replies in the tree. The chronological list and other advanced features require Pro.
 - [Installation](docs/installation.md)
 - [Free vs Pro](docs/free-vs-pro.md)
 - [Changelog](docs/changelog.md)
