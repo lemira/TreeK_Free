@@ -19,7 +19,7 @@ It contacts treek.support to download template files and check version compatibi
 
 ## Compatibility
 
-TreeK Free and Pro 4.1.1 support Kunena 7.1.1, 7.1.2 and 7.1.3, with the Joomla and PHP versions required by the respective Kunena version.
+TreeK 4 Free and Pro support Kunena 7.1.1, 7.1.2 and 7.1.3, with the Joomla and PHP versions required by the respective Kunena version.
 
 An internet connection is required during installation to download the matching TreeK template files from treek.support. Reinstall TreeK after updating Kunena.
 
@@ -63,7 +63,7 @@ Orders and downloads are handled through [Get Skin on treek.support](https://tre
 
 ## Documentation
 
-- [TreeK Pro 4.1.1 – Illustrated Guide](https://treek.support/treek-guide-411.html) — see how to follow replies in the tree. The chronological list and other advanced features require Pro.
+- [TreeK Pro 4 – Illustrated Guide](https://treek.support/treek-guide-411.html) — see how to follow replies in the tree. The chronological list and other advanced features require Pro.
 - [Installation](docs/installation.md)
 - [Free vs Pro](docs/free-vs-pro.md)
 - [Changelog](docs/changelog.md)
