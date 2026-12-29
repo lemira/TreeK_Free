@@ -5,12 +5,12 @@
     <description>TreeK Free package for Kunena Forum.</description>
     <element>pkg_treek</element>
     <type>package</type>
-    <version>4.1.1</version>
+    <version>4.1.3</version>
     <infourl title="TreeK Project">https://treek.support</infourl>
     <downloads>
       <downloadurl type="full" format="zip">https://treek.support/updates/pkg_treek_free.zip</downloadurl>
     </downloads>
-    <sha256>1dbd5e0867a3e5bc7993b9094288c1ea82c30f6927518494f48fcee242931c4c</sha256>
+    <sha256>4196e2fd130ef06b66e491822e3c638ad148aed87a57be8cfa80255361caea2c</sha256>
     <changelogurl>https://treek.support/updates/changelog.xml</changelogurl>
     <tags>
       <tag>stable</tag>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
     <changelog>
+        <element>pkg_treek</element><type>package</type><version>4.1.3</version>
+        <addition><item>On narrow screens, tap the reply count before a topic title to open its tree in Recent Topics or a category. Even zero opens the first post.</item></addition>
+        <fix><item>The mobile menu now shows the forum title set in Kunena.</item></fix>
+    </changelog>
+    <changelog>
         <element>pkg_treek</element><type>package</type><version>4.1.1</version>
         <change><item>Keep version numbering aligned with TreeK Pro 4.1.1.</item></change>
     </changelog>

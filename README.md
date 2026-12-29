@@ -41,6 +41,10 @@ The Free edition does not contain Pro implementation code.
 
 [Get TreeK Free](https://treek.support/get-treek-free). You can also find it in the [Joomla Extensions Directory](https://extensions.joomla.org/extension/communication/forum-add-ons-autonomous/treek-free/).
 
+**TreeK Free 4.1.3** · `pkg_treek_free.zip`
+
+SHA-256: `4196e2fd130ef06b66e491822e3c638ad148aed87a57be8cfa80255361caea2c`
+
 TreeK Pro is distributed separately. It can be fully tested on the project site, for example in this forum topic:
 
 https://treek.support/index.php/forum/examples-of-trees-on-forums/1-example-of-tree
