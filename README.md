@@ -6,6 +6,8 @@ losing the context of who replied to whom.
 
 TreeK Free lets you reply to posts and edit your own text posts directly within the discussion tree.
 
+On phones and tablets, tap the reply count to open the tree. It appears before the topic title on narrow screens and in the **Replies** column after the title on wider screens.
+
 The settings of the tree window allow the user to see the content of a single
 post or teasers (beginnings) of all posts on the topic at once, choose a
 convenient tree view, etc. without leaving the tree window.
